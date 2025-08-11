@@ -1,0 +1,7 @@
+server:
+  port: 8081
+spring:
+  codec:
+    max-in-memory-size: 1000MB
+  webflux:
+    max-in-memory-size: 1000MB
